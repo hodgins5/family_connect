@@ -933,6 +933,70 @@ body {
   gap: 0.35rem;
 }
 
+/* =========================================
+   Weather Location Switcher
+   ========================================= */
+.weather-loc-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.weather-loc-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.loc-nav-btn {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1;
+  color: var(--text-muted);
+  transition: all 0.15s;
+  padding: 0;
+}
+
+.loc-nav-btn:hover {
+  background: white;
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.weather-loc-dots {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.loc-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: none;
+  background: var(--border);
+  cursor: pointer;
+  transition: background 0.2s;
+  padding: 0;
+}
+
+.loc-dot.active {
+  background: #667eea;
+}
+
+.loc-dot:hover {
+  background: #a0aec0;
+}
+
 /* Scrollbar styling */
 ::-webkit-scrollbar {
   width: 5px;
